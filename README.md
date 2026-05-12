@@ -42,7 +42,7 @@ Both datasets are included in this repository. No external downloads or API call
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/pokemon-tcg-price-analysis.git
+git clone https://github.com/legacysti/pokemon-tcg-price-analysis.git
 cd pokemon-tcg-price-analysis
 
 # 2. (Recommended) Create a virtual environment
