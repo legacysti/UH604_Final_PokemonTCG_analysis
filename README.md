@@ -67,7 +67,7 @@ No GPU or special hardware is required. All analyses run on standard hardware in
 
 ```bash
 # Launch the notebook
-jupyter notebook pokemon_tcg_analysis.ipynb
+jupyter lab pokemon_tcg_analysis.ipynb
 ```
 
 Run all cells sequentially from top to bottom (**Cell → Run All** or **Kernel → Restart & Run All**). The notebook is self-contained: it loads the data, performs all preprocessing, runs the statistical tests, and generates every figure and table referenced in the written report.
