@@ -42,8 +42,8 @@ Both datasets are included in this repository. No external downloads or API call
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/legacysti/pokemon-tcg-price-analysis.git
-cd pokemon-tcg-price-analysis
+git clone https://github.com/legacysti/UH604_Final_PokemonTCG_analysis.git
+cd UH604_Final_PokemonTCG_analysis
 
 # 2. (Recommended) Create a virtual environment
 python -m venv venv
